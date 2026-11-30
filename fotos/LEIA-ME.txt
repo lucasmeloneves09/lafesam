@@ -1,0 +1,11 @@
+Coloque aqui a foto de cada aluno com exatamente este nome de arquivo (JPG, de preferência quadrada, 400x400 px):
+tabatah-hellen-santos-gomes.jpg
+raquel-cristina-marquesini-costa.jpg
+julia-sader-neves-ferreira.jpg
+luisa-costa-ramos.jpg
+sara-oliveira-dias-de-lucena.jpg
+marina-ermani.jpg
+gabriela-pellegi-goncalves.jpg
+nicolas-ribeiro-paes-colturato.jpg
+carlos-henrique-nunes.jpg
+renan-kaique-fioravante-pereira.jpgEnquanto a foto não existir, o site mostra as iniciais.
